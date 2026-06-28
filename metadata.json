@@ -1,0 +1,6 @@
+{
+  "name": "Knothex Sentinel",
+  "description": "Pre-submission integrity checks for scientific manuscripts (PageSpeed for Papers)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
